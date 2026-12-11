@@ -36,8 +36,8 @@
 - 官网 / 社群：[尘AI派（chenaipai.com）](https://chenaipai.com) · [关于我](https://chenaipai.com/about)
 - X (Twitter)：[@jinchenma_ai](https://x.com/jinchenma_ai)
 - B 站：[金尘马](https://space.bilibili.com/3690985529805565)
-- 抖音：[金尘马](https://v.douyin.com/n51hDk8pmGs)（`78151715599`）
-- 小红书：[金尘马](https://xhslink.com/m/8KZ5NO7DW29)（`5908880646`）
+- 抖音：[金尘马](https://v.douyin.com/n51hDk8pmGs)
+- 小红书：[金尘马](https://xhslink.com/m/8KZ5NO7DW29)
 - 微信公众号 / 视频号：搜索 `金尘马`
 
 <table>
