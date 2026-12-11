@@ -10,10 +10,6 @@
 
 ## ⭐ 招牌项目
 
-### [马上发 · jinchenma-social-publisher](https://github.com/jinchenma94/jinchenma-social-publisher) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-social-publisher?style=social)
-
-多平台视频上传与填写助手。用 Chrome 扩展把同一条视频上传到抖音、小红书、视频号、B 站和 YouTube，按平台填写标题、正文和标签，最后由你核对并发布。
-
 ### [jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-ai-video-editing?style=social)
 
 面向中文口播视频的一条龙 AI 剪辑 Skill（Apple Silicon Mac 本地运行）。把原片交给 Agent，自动转写并标出重录片段，审定文字后即可剪辑原声、加字幕，支持导出纯字幕版或带 MG 动效的暗黑科技风成片。
@@ -25,6 +21,10 @@
 ### [jinchenma-knowledge-base](https://github.com/jinchenma94/jinchenma-knowledge-base) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-knowledge-base?style=social)
 
 面向 AI Agent 的个人知识库底座，底座与私人数据分离。内置 11 个记录、查询、采集、AI 对话归档与分析内化 Skills，坚持原件保护与来源追溯，并支持飞书录音同步。
+
+### [jinchenma-social-publisher](https://github.com/jinchenma94/jinchenma-social-publisher) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-social-publisher?style=social)
+
+马上发是一款多平台视频上传与填写助手。用 Chrome 扩展把同一条视频上传到抖音、小红书、视频号、B 站和 YouTube，按平台填写标题、正文和标签，最后由你核对并发布。
 
 ## 🧰 其他开源
 
