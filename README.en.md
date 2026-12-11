@@ -36,8 +36,8 @@ An AI-native personal knowledge base foundation that cleanly separates the skill
 - Website & Community: [ChenAIPai (chenaipai.com)](https://chenaipai.com) · [About](https://chenaipai.com/about)
 - X (Twitter): [@jinchenma_ai](https://x.com/jinchenma_ai)
 - Bilibili: [金尘马](https://space.bilibili.com/3690985529805565)
-- Douyin: [金尘马](https://v.douyin.com/n51hDk8pmGs) (`78151715599`)
-- Xiaohongshu: [金尘马](https://xhslink.com/m/8KZ5NO7DW29) (`5908880646`)
+- Douyin: [金尘马](https://v.douyin.com/n51hDk8pmGs)
+- Xiaohongshu: [金尘马](https://xhslink.com/m/8KZ5NO7DW29)
 - WeChat Official Account / Channels: Search `金尘马`
 
 <table>
