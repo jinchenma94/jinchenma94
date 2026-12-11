@@ -10,6 +10,10 @@ I package the AI workflows I actually use every day for content creation and per
 
 ## ⭐ Featured projects
 
+### [jinchenma-social-publisher](https://github.com/jinchenma94/jinchenma-social-publisher) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-social-publisher?style=social)
+
+A Chrome extension that uploads the same video to Douyin, Xiaohongshu, WeChat Channels, Bilibili, and YouTube, and fills in each platform’s title, description, and tags. You review and publish on each platform.
+
 ### [jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-ai-video-editing?style=social)
 
 An end-to-end AI editing Skill for Chinese talking-head videos, running locally on Apple Silicon Macs. Hand raw footage to an Agent to transcribe, flag retakes, cut from an approved transcript, and export either clean subtitled cuts or dark-tech motion-graphics videos.
