@@ -8,7 +8,7 @@
 
 > 喜欢用大白话讲 AI，更看重工具在真实工作里到底能不能省时间、出结果。
 
-## ⭐ 招牌项目
+## ⭐ 主要项目
 
 ### [jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) ![GitHub stars](https://img.shields.io/github/stars/jinchenma94/jinchenma-ai-video-editing?style=social)
 
